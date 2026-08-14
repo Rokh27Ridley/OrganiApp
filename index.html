@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrganiApp</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23586315'/%3E%3Ccircle cx='22' cy='10' r='5' fill='%23d9a545'/%3E%3Ccircle cx='10' cy='22' r='4' fill='%23d9a545'/%3E%3C/svg%3E" />
+  <meta name="description" content="Organiza eventos sin fronteras. Busca espacios y servicios, gestiona invitados y cobra con boletos digitales, todo en un solo lugar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#" class="brand" data-nav="home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" data-i18n="brand">OrganiApp</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Principal">
+        <a href="#" data-nav="home" class="nav-link" data-i18n="nav.home">Inicio</a>
+        <a href="#" data-nav="explorar" class="nav-link" data-i18n="nav.explore">Explorar</a>
+        <a href="#" data-nav="invitados" class="nav-link" data-i18n="nav.guests">Invitados</a>
+        <a href="#" data-nav="nosotros" class="nav-link" data-i18n="nav.about">Nosotros</a>
+        <a href="#" data-nav="reserva" class="btn btn-primary btn-sm" data-i18n="nav.book">Reservar</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="locale" id="localeToggle" role="button" tabindex="0" aria-label="Idioma / Language">
+          <span class="locale-current" id="localeCurrent">ES</span>
+          <span class="locale-caret" aria-hidden="true"></span>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="Menú" aria-expanded="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name" data-i18n>OrganiApp</span>
+          </div>
+          <p data-i18n="footer.tagline">Organiza sin fronteras, celebra sin límites.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.product">Producto</h4>
+          <a href="#" data-nav="explorar" data-i18n="footer.explore">Explorar proveedores</a>
+          <a href="#" data-nav="reserva" data-i18n="footer.booking">Reservas</a>
+          <a href="#" data-nav="invitados" data-i18n="footer.guests">Gestión de invitados</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.privacy">Privacidad</h4>
+          <a href="#" data-nav="privacidad" data-i18n="footer.policy">Política de privacidad</a>
+          <a href="#" data-nav="privacidad" data-i18n="footer.gdpr">GDPR</a>
+          <a href="#" data-nav="privacidad" data-i18n="footer.ccpa">CCPA</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.company">Compañía</h4>
+          <a href="#" data-nav="nosotros" data-i18n="footer.aboutUs">Sobre nosotros</a>
+          <a href="#" data-nav="privacidad" data-i18n="footer.security">Seguridad</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> OrganiApp. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        <div class="footer-badges">
+          <span class="badge">SOC 2</span>
+          <span class="badge">GDPR</span>
+          <span class="badge">CCPA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
